@@ -125,4 +125,4 @@ The stroke detector was trained on the **TEKNOFEST 2021 Stroke Dataset** (Koc et
 
 ---
 
-Built by **Omar Refaat** - [GitHub](https://github.com/OMAR010110) - [LinkedIn](https://www.linkedin.com/in/omar-reefat-9394a3249/)
+Built by **Omar Reefat** - [GitHub](https://github.com/OMAR010110) - [LinkedIn](https://www.linkedin.com/in/omar-reefat-9394a3249/)
