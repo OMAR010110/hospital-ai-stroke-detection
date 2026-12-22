@@ -1,0 +1,26 @@
+# Python 3.12 recommended (the vital-signs model was trained on Python 3.12.10).
+# Versions below were installed together and tested with this app.
+
+streamlit==1.67.0
+
+# Tab 1 - must match the training environment, otherwise the pickle may not load.
+# Read from vital_signs_risk_model.pkl itself: _sklearn_version = 1.8.0, XGBoost model version 3.4.1.
+# TODO(Omar): confirm with `pip freeze` in the training environment.
+scikit-learn==1.8.0
+xgboost==3.4.1
+joblib==1.6.0
+shap==0.54.1
+numpy==2.5.3
+pandas==3.0.5
+
+# Tab 2 - same Ultralytics version as the training notebook (8.4.216). Pulls in torch.
+ultralytics==8.4.216
+opencv-python-headless==5.0.0.93
+pillow==12.3.0
+pydicom==3.0.2
+
+# Authentication
+bcrypt==5.0.0
+
+# Tests
+pytest==9.1.1

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local database created on first run (users + prediction log)
+data/*.db
+
+# Model weights are published as a GitHub Release asset, not committed
+models/*.pt
+
+# Environment
+.env
+.DS_Store
