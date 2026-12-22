@@ -1,0 +1,15 @@
+[server]
+# Must match MAX_UPLOAD_MB in config.py (Streamlit rejects bigger files before our code runs).
+maxUploadSize = 10
+
+[browser]
+# Privacy: do not send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[theme]
+# Clinical palette, mirrored in ui.py (tokens at the top of that file).
+primaryColor = "#0E6F8E"
+backgroundColor = "#F4F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#3C4C61"
+font = "sans serif"
